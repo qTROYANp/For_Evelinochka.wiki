@@ -6,6 +6,6 @@ Welcome to the For_Evelinochka wiki!
     <link type="text/css" rel="stylesheet" media="all" href="style.css" />
   </head>
   <body>
-    <h1>Hello, World!</h1>
+    <h1>На самом деле я изменил все и тут уже другой файл</h1>
   </body>
 </html>
